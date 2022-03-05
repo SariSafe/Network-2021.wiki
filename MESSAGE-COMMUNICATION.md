@@ -1,0 +1,2 @@
+In order to send a message to another user, click the target user name in the online users listbox, write the message and click ‘SEND’. The target user can check received messages by clicking the user name of the source user.
+![image](https://user-images.githubusercontent.com/98646866/156892139-78641d09-c8ab-4cd4-aaa3-c9ab5634288c.png)
