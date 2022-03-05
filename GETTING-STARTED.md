@@ -3,7 +3,7 @@ We can run  the GUI by two operating systems : Linux & Windows
 # Linux :
 
 -  There  Need to download/install two packages Tkinter and asyncio our project based on them while Coding in Python...
--  Python 3.10.0 Release
+-  Python 3.10.0 Release and upper 
  - In order to use this chat application, the server that handles the communication must be set up first. This can be done with the following command at the root folder of the project:
 
 ## 1.python3 main-server.py
