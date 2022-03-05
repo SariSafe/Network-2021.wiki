@@ -17,7 +17,7 @@ We can run  the GUI by two operating systems : Linux & Windows
 ## 2.python3 main-client.py
 ![image](https://user-images.githubusercontent.com/98646866/156891981-9ebb700e-92f8-49d5-878d-42d3faf1c7dd.png)
 
-## 3.CONNECTING TO SERVER:
+## 3.CONNECTING TO SERVER
 
 After the server application has started and the client application has successfully launched, users must pick an username and click the ‘CONNECT’ button in the client app. After a successful log-in, a message showing that the user has indeed logged-in will be presented and the user name will be added to the list of online users (listbox at the upper left).
 
@@ -39,7 +39,7 @@ The server will silently run in the background. After the server is running, use
 
 ![image](https://user-images.githubusercontent.com/98646866/156899068-dca769f3-7db1-4ea6-9b3e-838bda5305ee.png)
 
-## 3.CONNECTING TO SERVER:
+## 3.CONNECTING TO SERVER
 
 After the server application has started and the client application has successfully launched, users must pick an username and click the ‘CONNECT’ button in the client app. After a successful log-in, a message showing that the user has indeed logged-in will be presented and the user name will be added to the list of online users (listbox at the upper left).
 
